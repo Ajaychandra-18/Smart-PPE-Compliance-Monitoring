@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets (keep data/ppe.yaml)
+data/raw/
+data/processed/
+data/interim/
+
+# Training runs and generated outputs
+runs/
+outputs/
+*.mp4
+*.avi
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Local test images
+bus.jpg
+test_ppe.jpg
+test_ppe_2.jpg
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
